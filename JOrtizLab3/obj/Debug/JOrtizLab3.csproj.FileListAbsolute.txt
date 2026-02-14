@@ -1,0 +1,15 @@
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\Lab3StateDatabase.accdb
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\JOrtizLab3.exe.config
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\JOrtizLab3.exe
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\JOrtizLab3.pdb
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.csproj.AssemblyReference.cache
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.Form1.resources
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.Properties.Resources.resources
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.csproj.GenerateResource.cache
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.csproj.CoreCompileInputs.cache
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.exe
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.pdb
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\JOrtizClassLibrary.dll
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\bin\Debug\JOrtizClassLibrary.pdb
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.csproj.Up2Date
+C:\Users\Jaydee\Documents\1# School\2026 School\JOrtizLab3\obj\Debug\JOrtizLab3.DetailsForm.resources
